@@ -2,11 +2,11 @@
 
 Name:		perl-%{module}
 Version:	0.75
-Release:	6
+Release:	7
 License:	GPL or Artistic
 Group:		Development/Perl
 Summary:	The MKDoc XML Toolkit
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/MKDoc-XML
 Source:		http://www.cpan.org/modules/by-module/MKDoc/%{module}-%{version}.tar.gz
 
 BuildRequires:	make
